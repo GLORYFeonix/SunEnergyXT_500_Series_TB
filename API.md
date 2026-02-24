@@ -26,59 +26,59 @@ GET http://{inverter_ip}/read
 {
   "state": {
     "reported": {
-      "WS": "string",      // Work status
-      "WR": "string",      // Work mode
-      "ST": "string",      // System time
-      "IW": 1234,          // Input power (W)
-      "OP": 1200,          // Output power (W)
-      "PV": 1234,          // PV total power (W)
+      "WS": "string",      // Wi-Fi network name
+      "WR": "string",      // Wi-Fi signal strength
+      "ST": "string",      // System status
+      "IW": 1234,          // Total input power (W)
+      "OP": 1200,          // Total output power (W)
+      "PV": 1234,          // Total PV input power (W)
       "PV1": 300,          // PV string 1 power (W)
       "PV2": 310,          // PV string 2 power (W)
       "PV3": 315,          // PV string 3 power (W)
       "PV4": 309,          // PV string 4 power (W)
-      "II1": 1.5,          // Input current 1 (A)
-      "II2": 1.6,          // Input current 2 (A)
-      "II3": 1.5,          // Input current 3 (A)
-      "II4": 1.6,          // Input current 4 (A)
-      "VP1": 200.5,        // Input voltage 1 (V)
-      "VP2": 201.0,        // Input voltage 2 (V)
-      "VP3": 200.8,        // Input voltage 3 (V)
-      "VP4": 201.2,        // Input voltage 4 (V)
-      "GP": 100,           // Grid power (W)
-      "LP": 1100,          // Load power (W)
-      "GD1": 12345,        // Grid generation total (kwh)
-      "GD2": 67890,        // Grid generation total 2 (kwh)
-      "LD": 54321,         // Load consumption total (kwh)
-      "SC": 95,            // System status (%)
-      "SC0": 90,           // System status 0 (%)
-      "SC1": 92,           // System status 1 (%)
-      "SC2": 94,           // System status 2 (%)
-      "SC3": 96,           // System status 3 (%)
-      "SC4": 98,           // System status 4 (%)
-      "SC5": 100,          // System status 5 (%)
-      "ON": "online",      // Online status
-      "ES": "normal",      // Error status
-      "BS0": "normal",     // Battery status 0
-      "BS1": "normal",     // Battery status 1
-      "BS2": "normal",     // Battery status 2
-      "BS3": "normal",     // Battery status 3
-      "BS4": "normal",     // Battery status 4
-      "BS5": "normal",     // Battery status 5
-      "AS": "normal",      // Alarm status
-      "DS": "normal",      // Device status
-      "SN": "1234567890",  // Serial number
-      "MS": "SunEnergyXT", // Manufacturer
-      "GS": 1000,           // Grid power setting (W)
-      "IS": 500,            // Input power setting (W)
-      "SI": 10,             // Start charging current (%)
-      "SA": 95,             // Charging termination voltage (%)
-      "SO": 20,             // Discharging termination voltage (%)
-      "PT": 60,             // Protection time (min)
-      "LM": 1,              // Light mode (0=off, 1=on)
-      "MM": 0,              // Mute mode (0=off, 1=on)
-      "PM": 1,              // Power mode (0=off, 1=on)
-      "MD": "SunEnergyXT 500", // Model
-      "TZ": "UTC+8"         // Time zone
+      "II1": 1.5,          // PV string 1 input current (A)
+      "II2": 1.6,          // PV string 2 input current (A)
+      "II3": 1.5,          // PV string 3 input current (A)
+      "II4": 1.6,          // PV string 4 input current (A)
+      "VP1": 200.5,        // PV string 1 input voltage (V)
+      "VP2": 201.0,        // PV string 2 input voltage (V)
+      "VP3": 200.8,        // PV string 3 input voltage (V)
+      "VP4": 201.2,        // PV string 4 input voltage (V)
+      "GP": 100,           // Grid port power (W)
+      "LP": 1100,          // Load port power (W)
+      "GD1": 12345,        // Today's grid charge energy (kwh)
+      "GD2": 67890,        // Today's grid feed-in energy (kwh)
+      "LD": 54321,         // Today's off-grid output energy (kwh)
+      "SC": 95,            // System battery level (%)
+      "SC0": 90,           // Head unit battery level (%)
+      "SC1": 92,           // Expansion unit 1 battery level (%)
+      "SC2": 94,           // Expansion unit 2 battery level (%)
+      "SC3": 96,           // Expansion unit 3 battery level (%)
+      "SC4": 98,           // Expansion unit 4 battery level (%)
+      "SC5": 100,          // Expansion unit 5 battery level (%)
+      "ON": "online",      // Number of online battery packs
+      "ES": "normal",      // Firmware version (Wi-Fi unit)
+      "BS0": "normal",     // Firmware version (BMS 0)
+      "BS1": "normal",     // Firmware version (BMS 1)
+      "BS2": "normal",     // Firmware version (BMS 2)
+      "BS3": "normal",     // Firmware version (BMS 3)
+      "BS4": "normal",     // Firmware version (BMS 4)
+      "BS5": "normal",     // Firmware version (BMS 5)
+      "AS": "normal",      // Firmware version (AC unit)
+      "DS": "normal",      // Firmware version (DC unit)
+      "SN": "1234567890",  // System host serial number
+      "MS": "SunEnergyXT", // Meter status
+      "GS": 1000,           // System grid port power setpoint (W)
+      "IS": 500,            // System maximum inverter power setpoint (W)
+      "SI": 10,             // System minimum discharge SOC (%)
+      "SA": 95,             // System maximum charge SOC (%)
+      "SO": 20,             // System load port discharge SOC limit (%)
+      "PT": 60,             // System auto-shutdown time (min)
+      "LM": 1,              // Local mode switch (0=off, 1=on)
+      "MM": 0,              // Local zero feed-in mode switch (0=off, 1=on)
+      "PM": 1,              // Parallel mode switch (0=off, 1=on)
+      "MD": "SunEnergyXT 500", // Local meter data format
+      "TZ": "UTC+8"         // System time zone
     }
   }
 }
@@ -116,65 +116,65 @@ GET http://{inverter_ip}/read
 
 | Parameter | Description | Unit |
 |-----------|-------------|------|
-| WS | Work status | - |
-| WR | Work mode | - |
-| ST | System time | - |
-| IW | Input power | W |
-| OP | Output power | W |
-| PV | PV total power | W |
+| WS | Wi-Fi network name | - |
+| WR | Wi-Fi signal strength | dB |
+| ST | System status | - |
+| IW | Total input power | W |
+| OP | Total output power | W |
+| PV | Total PV input power | W |
 | PV1 | PV string 1 power | W |
 | PV2 | PV string 2 power | W |
 | PV3 | PV string 3 power | W |
 | PV4 | PV string 4 power | W |
-| II1 | Input current 1 | A |
-| II2 | Input current 2 | A |
-| II3 | Input current 3 | A |
-| II4 | Input current 4 | A |
-| VP1 | Input voltage 1 | V |
-| VP2 | Input voltage 2 | V |
-| VP3 | Input voltage 3 | V |
-| VP4 | Input voltage 4 | V |
-| GP | Grid power | W |
-| LP | Load power | W |
-| GD1 | Grid generation total | kwh |
-| GD2 | Grid generation total 2 | kwh |
-| LD | Load consumption total | kwh |
-| SC | System status | % |
-| SC0 | System status 0 | % |
-| SC1 | System status 1 | % |
-| SC2 | System status 2 | % |
-| SC3 | System status 3 | % |
-| SC4 | System status 4 | % |
-| SC5 | System status 5 | % |
-| ON | Online status | - |
-| ES | Error status | - |
-| BS0 | Battery status 0 | - |
-| BS1 | Battery status 1 | - |
-| BS2 | Battery status 2 | - |
-| BS3 | Battery status 3 | - |
-| BS4 | Battery status 4 | - |
-| BS5 | Battery status 5 | - |
-| AS | Alarm status | - |
-| DS | Device status | - |
-| SN | Serial number | - |
-| MS | Manufacturer | - |
+| II1 | PV string 1 input current | A |
+| II2 | PV string 2 input current | A |
+| II3 | PV string 3 input current | A |
+| II4 | PV string 4 input current | A |
+| VP1 | PV string 1 input voltage | V |
+| VP2 | PV string 2 input voltage | V |
+| VP3 | PV string 3 input voltage | V |
+| VP4 | PV string 4 input voltage | V |
+| GP | Grid port power | W |
+| LP | Load port power | W |
+| GD1 | Today's grid charge energy | kwh |
+| GD2 | Today's grid feed-in energy | kwh |
+| LD | Today's off-grid output energy | kwh |
+| SC | System battery level | % |
+| SC0 | Head unit battery level | % |
+| SC1 | Expansion unit 1 battery level | % |
+| SC2 | Expansion unit 2 battery level | % |
+| SC3 | Expansion unit 3 battery level | % |
+| SC4 | Expansion unit 4 battery level | % |
+| SC5 | Expansion unit 5 battery level | % |
+| ON | Number of online battery packs | - |
+| ES | Firmware version (Wi-Fi unit) | - |
+| BS0 | Firmware version (BMS 0) | - |
+| BS1 | Firmware version (BMS 1) | - |
+| BS2 | Firmware version (BMS 2) | - |
+| BS3 | Firmware version (BMS 3) | - |
+| BS4 | Firmware version (BMS 4) | - |
+| BS5 | Firmware version (BMS 5) | - |
+| AS | Firmware version (AC unit) | - |
+| DS | Firmware version (DC unit) | - |
+| SN | System host serial number | - |
+| MS | Meter status | - |
 
 ### Read-Write Parameters
 
 | Parameter | Description | Unit | Range | Step |
 |-----------|-------------|------|-------|------|
-| GS | Grid power setting | W | -2400 to 2400 | 10 |
-| IS | Input power setting | W | 1 to 2400 | 10 |
-| SI | Start charging current | % | 1 to 30 | 1 |
-| SA | Charging termination voltage | % | 70 to 100 | 1 |
-| SO | Discharging termination voltage | % | 1 to 30 | 1 |
-| PT | Protection time | min | 30 to 1440 | 1 |
-| LM | Light mode | - | 0 (off) to 1 (on) | - |
-| MM | Mute mode | - | 0 (off) to 1 (on) | - |
-| PM | Power mode | - | 0 (off) to 1 (on) | - |
-| MD | Model | - | String | - |
-| TZ | Time zone | - | String | - |
-| RT | Restart (trigger) | - | 1 (trigger) | - |
+| GS | System grid port power setpoint | W | -2400 to 2400 | 10 |
+| IS | System maximum inverter power setpoint | W | 1 to 2400 | 10 |
+| SI | System minimum discharge SOC | % | 1 to 30 | 1 |
+| SA | System maximum charge SOC | % | 70 to 100 | 1 |
+| SO | System load port discharge SOC limit | % | 1 to 30 | 1 |
+| PT | System auto-shutdown time | min | 30 to 1440 | 1 |
+| LM | Local mode switch | - | 0 (off) to 1 (on) | - |
+| MM | Local zero feed-in mode switch | - | 0 (off) to 1 (on) | - |
+| PM | Parallel mode switch | - | 0 (off) to 1 (on) | - |
+| MD | Local meter data format | - | String | - |
+| TZ | System time zone | - | String | - |
+| RT | System restart (trigger) | - | 1 (trigger) | - |
 
 ## Usage Examples
 
