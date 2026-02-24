@@ -6,42 +6,42 @@
 
 ## Language / Sprache / 语言
 
-- [English](README.md) (default)
+- [Deutsch](README.md) (default)
 - [中文](README.zh.md)
-- [Deutsch](README.de.md)
+- [English](README.en.md)
 
-## Introduction
+## Einführung
 
-SunEnergyXT 500 Series is a custom integration for Home Assistant that allows you to monitor and control SunEnergyXT 500 series inverters.
+SunEnergyXT 500 Series ist eine benutzerdefinierte Integration für Home Assistant, mit der Sie SunEnergyXT 500-Serien-Wechselrichter überwachen und steuern können.
 
-## Features
+## Funktionen
 
-- Monitor real-time status and data of the inverter
-- Control various modes and settings of the inverter
-- Adjust parameters of the inverter
-- Support automatic device discovery via Zeroconf
+- Überwachung des Echtzeitstatus und der Daten des Wechselrichters
+- Steuerung verschiedener Modi und Einstellungen des Wechselrichters
+- Anpassung der Parameter des Wechselrichters
+- Unterstützung der automatischen Geräteerkennung über Zeroconf
 
 ## Installation
 
-### Install via HACS (Recommended)
+### Installation über HACS (empfohlen)
 
-1. Open HACS in Home Assistant
-2. Click the three dots in the top right corner and select "Custom repositories"
-3. Enter the repository address: https://github.com/GLORYFeonix/SunEnergyXT_500_Series
-4. Select "Integration" as the category
-5. Click "Add"
-6. Search for "SunEnergyXT 500 Series"
-7. Click "Download"
-8. Restart Home Assistant
+1. Öffnen Sie HACS in Home Assistant
+2. Klicken Sie auf die drei Punkte in der oberen rechten Ecke und wählen Sie "Custom repositories"
+3. Geben Sie die Repository-Adresse ein: https://github.com/GLORYFeonix/SunEnergyXT_500_Series
+4. Wählen Sie "Integration" als Kategorie
+5. Klicken Sie auf "Add"
+6. Suchen Sie nach "SunEnergyXT 500 Series"
+7. Klicken Sie auf "Herunterladen"
+8. Starten Sie Home Assistant neu
 
-### Manual Installation
+### Manuelle Installation
 
-1. Download the latest [release package](https://github.com/GLORYFeonix/SunEnergyXT_500_Series/releases)
-2. Extract to `config/custom_components/` directory
-3. Ensure the directory structure is `config/custom_components/sunenergyxt/`
-4. Restart Home Assistant
+1. Laden Sie das neueste [Release-Paket](https://github.com/GLORYFeonix/SunEnergyXT_500_Series/releases) herunter
+2. Entpacken Sie es in das Verzeichnis `config/custom_components/`
+3. Stellen Sie sicher, dass die Verzeichnisstruktur `config/custom_components/sunenergyxt/` ist
+4. Starten Sie Home Assistant neu
 
-#### Final Directory Structure Example
+#### Beispiel der endgültigen Verzeichnisstruktur
 
 ```
 custom_components
@@ -62,117 +62,117 @@ custom_components
             └── zh-Hans.json
 ```
 
-## Configuration
+## Konfiguration
 
-1. In Home Assistant, go to "Configuration" > "Devices & Services"
-2. Click "+ Add Integration"
-3. Search for "SunEnergyXT 500 Series"
-4. Follow the prompts to complete the configuration process
-   - Enter the IP address of the inverter
-   - Enter the serial number of the inverter
+1. Gehen Sie in Home Assistant zu "Konfiguration" > "Geräte & Dienste"
+2. Klicken Sie auf "+ Integration hinzufügen"
+3. Suchen Sie nach "SunEnergyXT 500 Series"
+4. Folgen Sie den Anweisungen, um den Konfigurationsprozess abzuschließen
+   - Geben Sie die IP-Adresse des Wechselrichters ein
+   - Geben Sie die Seriennummer des Wechselrichters ein
 
-## Entity Description
+## Entitätsbeschreibung
 
 ### Sensor
 
-| Entity ID | Name | Unit | Description |
-|-----------|------|------|-------------|
-| WS | Work Status | - | Work status of the inverter |
-| WR | Work Mode | - | Work mode of the inverter |
-| ST | System Time | - | System time of the inverter |
-| IW | Input Power | W | Input power of the inverter |
-| OP | Output Power | W | Output power of the inverter |
-| PV | PV Total Power | W | Total photovoltaic power |
-| PV1 | PV String 1 Power | W | Power of photovoltaic string 1 |
-| PV2 | PV String 2 Power | W | Power of photovoltaic string 2 |
-| PV3 | PV String 3 Power | W | Power of photovoltaic string 3 |
-| PV4 | PV String 4 Power | W | Power of photovoltaic string 4 |
-| II1 | Input Current 1 | A | Input current 1 |
-| II2 | Input Current 2 | A | Input current 2 |
-| II3 | Input Current 3 | A | Input current 3 |
-| II4 | Input Current 4 | A | Input current 4 |
-| VP1 | Input Voltage 1 | V | Input voltage 1 |
-| VP2 | Input Voltage 2 | V | Input voltage 2 |
-| VP3 | Input Voltage 3 | V | Input voltage 3 |
-| VP4 | Input Voltage 4 | V | Input voltage 4 |
-| GP | Grid Power | W | Grid power |
-| LP | Load Power | W | Load power |
-| GD1 | Grid Generation Total | kwh | Total grid generation |
-| GD2 | Grid Generation Total 2 | kwh | Total grid generation 2 |
-| LD | Load Consumption Total | kwh | Total load consumption |
-| SC | System Status | % | System status |
-| SC0 | System Status 0 | % | System status 0 |
-| SC1 | System Status 1 | % | System status 1 |
-| SC2 | System Status 2 | % | System status 2 |
-| SC3 | System Status 3 | % | System status 3 |
-| SC4 | System Status 4 | % | System status 4 |
-| SC5 | System Status 5 | % | System status 5 |
-| ON | Online Status | - | Online status of the inverter |
-| ES | Error Status | - | Error status of the inverter |
-| BS0 | Battery Status 0 | - | Battery status 0 |
-| BS1 | Battery Status 1 | - | Battery status 1 |
-| BS2 | Battery Status 2 | - | Battery status 2 |
-| BS3 | Battery Status 3 | - | Battery status 3 |
-| BS4 | Battery Status 4 | - | Battery status 4 |
-| BS5 | Battery Status 5 | - | Battery status 5 |
-| AS | Alarm Status | - | Alarm status of the inverter |
-| DS | Device Status | - | Device status |
-| SN | Serial Number | - | Serial number of the inverter |
-| MS | Manufacturer | - | Manufacturer of the inverter |
+| Entitäts-ID | Name | Einheit | Beschreibung |
+|------------|------|---------|-------------|
+| WS | WLAN-SSID | - | Wi-Fi-Netzwerkname |
+| WR | WLAN-Signalstrke | dB | Wi-Fi-Signalstrke |
+| ST | Systemstatus | - | Systemstatus |
+| IW | Gesamteingangsleistung des Systems | W | Gesamte Eingangsleistung |
+| OP | Gesamtausgangsleistung des Systems | W | Gesamte Ausgangsleistung |
+| PV | PV-Gesamteingangsleistung | W | PV-Gesamteingangsleistung |
+| PV1 | PV 1 Eingangsleistung | W | PV-String 1 Leistung |
+| PV2 | PV 2 Eingangsleistung | W | PV-String 2 Leistung |
+| PV3 | PV 3 Eingangsleistung | W | PV-String 3 Leistung |
+| PV4 | PV 4 Eingangsleistung | W | PV-String 4 Leistung |
+| II1 | PV 1 Eingangsstrom | A | PV-String 1 Eingangsstrom |
+| II2 | PV 2 Eingangsstrom | A | PV-String 2 Eingangsstrom |
+| II3 | PV 3 Eingangsstrom | A | PV-String 3 Eingangsstrom |
+| II4 | PV 4 Eingangsstrom | A | PV-String 4 Eingangsstrom |
+| VP1 | PV 1 Eingangsspannung | V | PV-String 1 Eingangsspannung |
+| VP2 | PV 2 Eingangsspannung | V | PV-String 2 Eingangsspannung |
+| VP3 | PV 3 Eingangsspannung | V | PV-String 3 Eingangsspannung |
+| VP4 | PV 4 Eingangsspannung | V | PV-String 4 Eingangsspannung |
+| GP | Systemleistung am Netzanschluss | W | Netzanschlussleistung |
+| LP | Systemleistung am Lastanschluss | W | Lastanschlussleistung |
+| GD1 | Heutige Netzladung | kwh | Heutige Netzladung |
+| GD2 | Heutige Netzeinspeisung | kwh | Heutige Netzeinspeisung |
+| LD | Heutige Off-Grid-Ausgabe | kwh | Heutige Off-Grid-Ausgabe |
+| SC | System-Speicherlevel | % | System-Batteriestand |
+| SC0 | Kopfspeicher | % | Hauptgert-Batteriestand |
+| SC1 | Erweiterungsspeicher 1 | % | Erweiterungsgert 1 Batteriestand |
+| SC2 | Erweiterungsspeicher 2 | % | Erweiterungsgert 2 Batteriestand |
+| SC3 | Erweiterungsspeicher 3 | % | Erweiterungsgert 3 Batteriestand |
+| SC4 | Erweiterungsspeicher 4 | % | Erweiterungsgert 4 Batteriestand |
+| SC5 | Erweiterungsspeicher 5 | % | Erweiterungsgert 5 Batteriestand |
+| ON | Anzahl der Online-Batteriepacks | - | Anzahl der Online-Batteriepacks |
+| ES | Firmware-Version (Wi-Fi) | - | Firmware-Version (Wi-Fi-Einheit) |
+| BS0 | Firmware-Version (BMS 0) | - | Firmware-Version (BMS 0) |
+| BS1 | Firmware-Version (BMS 1) | - | Firmware-Version (BMS 1) |
+| BS2 | Firmware-Version (BMS 2) | - | Firmware-Version (BMS 2) |
+| BS3 | Firmware-Version (BMS 3) | - | Firmware-Version (BMS 3) |
+| BS4 | Firmware-Version (BMS 4) | - | Firmware-Version (BMS 4) |
+| BS5 | Firmware-Version (BMS 5) | - | Firmware-Version (BMS 5) |
+| AS | Firmware-Version (AC-Einheit) | - | Firmware-Version (AC-Einheit) |
+| DS | Firmware-Version (DC-Einheit) | - | Firmware-Version (DC-Einheit) |
+| SN | SN des Systemhosts | - | Systemhost-Seriennummer |
+| MS | Zhlerstatus | - | Zhlerstatus |
 
 ### Number
 
-| Entity ID | Name | Unit | Range | Step | Description |
-|-----------|------|------|-------|------|-------------|
-| GS | Grid Power Setting | W | -2400 to 2400 | 10 | Grid power setting |
-| IS | Input Power Setting | W | 1 to 2400 | 10 | Input power setting |
-| SI | Start Charging Current | % | 1 to 30 | 1 | Start charging current |
-| SA | Charging Termination Voltage | % | 70 to 100 | 1 | Charging termination voltage |
-| SO | Discharging Termination Voltage | % | 1 to 30 | 1 | Discharging termination voltage |
-| PT | Protection Time | min | 30 to 1440 | 1 | Protection time |
+| Entitäts-ID | Name | Einheit | Bereich | Schritt | Beschreibung |
+|------------|------|---------|--------|--------|-------------|
+| GS | Sollwert Leistung Netzanschluss | W | -2400 bis 2400 | 10 | Sollwert Leistung Netzanschluss |
+| IS | Sollwert max. Wechselrichterleistung | W | 1 bis 2400 | 10 | Sollwert max. Wechselrichterleistung |
+| SI | System Entladegrenze | % | 1 bis 30 | 1 | System minimale Entladung SOC |
+| SA | System Ladegrenze | % | 70 bis 100 | 1 | System maximale Ladung SOC |
+| SO | Systemlastanschluss-Entladegrenze | % | 1 bis 30 | 1 | Systemlastanschluss-Entladegrenze SOC |
+| PT | Einstellung der automatischen Abschaltzeit | min | 30 bis 1440 | 1 | System automatische Abschaltzeit |
 
 ### Button
 
-| Entity ID | Name | Description |
-|-----------|------|-------------|
-| RT | Restart | Restart the inverter |
+| Entitäts-ID | Name | Beschreibung |
+|------------|------|-------------|
+| RT | Systemneustart | System neu starten |
 
 ### Switch
 
-| Entity ID | Name | Description |
-|-----------|------|-------------|
-| LM | Light Mode | Light mode switch |
-| MM | Mute Mode | Mute mode switch |
-| PM | Power Mode | Power mode switch |
+| Entitäts-ID | Name | Beschreibung |
+|------------|------|-------------|
+| LM | Lokaler Modus | Lokaler Modus-Schalter |
+| MM | Lokaler Nulleinspeisemodus | Lokaler Nulleinspeisemodus-Schalter |
+| PM | Parallelbetrieb | Parallelbetriebs-Schalter |
 
 ### Text
 
-| Entity ID | Name | Description |
-|-----------|------|-------------|
-| MD | Model | Model of the inverter |
-| TZ | Time Zone | Time zone setting of the inverter |
+| Entitäts-ID | Name | Beschreibung |
+|------------|------|-------------|
+| MD | Lokales Zhlerdatenformat | Lokales Zhlerdatenformat |
+| TZ | Systemzeitzone | Systemzeitzone |
 
-## Troubleshooting
+## Fehlerbehebung
 
-### Device Not Found
+### Gerät nicht gefunden
 
-- Ensure the inverter is powered on and connected to the network
-- Ensure Home Assistant and the inverter are on the same network segment
-- Try manually entering the inverter's IP address
+- Stellen Sie sicher, dass der Wechselrichter eingeschaltet und mit dem Netzwerk verbunden ist
+- Stellen Sie sicher, dass Home Assistant und der Wechselrichter im selben Netzwerksegment sind
+- Versuchen Sie, die IP-Adresse des Wechselrichters manuell einzugeben
 
-### Data Update Issues
+### Datenaktualisierungsprobleme
 
-- Check if the network connection is stable
-- Check if the inverter is working normally
-- Try restarting the inverter and Home Assistant
+- Überprüfen Sie, ob die Netzwerkverbindung stabil ist
+- Überprüfen Sie, ob der Wechselrichter normal arbeitet
+- Versuchen Sie, den Wechselrichter und Home Assistant neu zu starten
 
-## Contribution
+## Beitrag
 
-Contributions are welcome! Please submit issues or pull requests on [GitHub](https://github.com/GLORYFeonix/SunEnergyXT_500_Series).
+Beiträge sind willkommen! Bitte senden Sie Issues oder Pull Requests auf [GitHub](https://github.com/GLORYFeonix/SunEnergyXT_500_Series).
 
-## License
+## Lizenz
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Dieses Projekt ist unter der MIT-Lizenz lizenziert - Details finden Sie in der [LICENSE](LICENSE)-Datei.
 
 [releases-shield]: https://img.shields.io/github/release/GLORYFeonix/SunEnergyXT_500_Series.svg
 [releases]: https://github.com/GLORYFeonix/SunEnergyXT_500_Series/releases
