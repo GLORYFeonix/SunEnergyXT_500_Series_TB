@@ -42,6 +42,14 @@ SWITCH_META: dict[str, dict[str, Any]] = {
         "device_class": SwitchDeviceClass.OUTLET,
         "icon": "mdi:link-variant",
     },
+    "LFB": {
+        "device_class": SwitchDeviceClass.OUTLET,
+        "icon": "mdi:link-variant",
+    },
+    "LPS": {
+        "device_class": SwitchDeviceClass.OUTLET,
+        "icon": "mdi:link-variant",
+    },
 }
 
 
@@ -79,6 +87,8 @@ async def async_setup_entry(
         "LM",
         "MM",
         "PM",
+        "LFB",
+        "LPS",
     ]
 
     for key in keys:

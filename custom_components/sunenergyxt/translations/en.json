@@ -191,6 +191,9 @@
             },
             "pt": {
                 "name": "System Auto-Shutdown Time Setting"
+            },
+            "mg": {
+                "name": "Maximum grid-connected output power"
             }
         },
         "button": {
@@ -207,6 +210,12 @@
             },
             "pm": {
                 "name": "System Parallel Mode"
+            },
+            "lfb": {
+                "name": "Load priority switch"
+            },
+            "lps": {
+                "name": "Off-grid output switch"
             }
         },
         "text": {
