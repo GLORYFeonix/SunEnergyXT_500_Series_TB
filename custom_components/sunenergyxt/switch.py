@@ -207,7 +207,7 @@ class SunlitSwitch(CoordinatorEntity[SunlitDataUpdateCoordinator], SwitchEntity)
             value = 1 if is_on else 0
             md_value = self.coordinator.data.get("MD", "").strip()
             if value == 0:
-                payload = {"state": {"MM": 0, "MD":""}}
+                payload = {"state": {"MM": 0, "MD": ""}}
             elif md_value == "":
                 is_on = False
                 return
