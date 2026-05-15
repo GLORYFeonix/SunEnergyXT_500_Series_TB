@@ -196,8 +196,6 @@ class SunlitNumber(CoordinatorEntity[SunlitDataUpdateCoordinator], NumberEntity)
         if device_info["model"] == "SunEnergyXT 500":
             if self._key == "GS":
                 self._attr_native_max_value = 800
-            if self._key == "IS":
-                self._attr_native_max_value = 800
             if self._key == "MG":
                 self._attr_native_max_value = 800
 

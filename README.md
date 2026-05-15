@@ -130,6 +130,7 @@ custom_components
 | SA | System Ladegrenze | % | 70 bis 100 | 1 | System maximale Ladung SOC |
 | SO | Systemlastanschluss-Entladegrenze | % | 1 bis 30 | 1 | Systemlastanschluss-Entladegrenze SOC |
 | PT | Einstellung der automatischen Abschaltzeit | min | 30 bis 1440 | 1 | System automatische Abschaltzeit |
+| MG | Maximale netzgekoppelte Ausgangsleistung | W | 1 bis 2400 | 1 | Maximale netzgekoppelte Ausgangsleistung |
 
 ### Button
 
@@ -144,6 +145,8 @@ custom_components
 | LM | Lokaler Modus | Lokaler Modus-Schalter |
 | MM | Lokaler Nulleinspeisemodus | Lokaler Nulleinspeisemodus-Schalter |
 | PM | Parallelbetrieb | Parallelbetriebs-Schalter |
+| LFB | Schalter für Lastpriorität | Schalter für Lastpriorität |
+| LPS | Schalter für den Inselausgang | Schalter für den Inselausgang |
 
 ### Text
 

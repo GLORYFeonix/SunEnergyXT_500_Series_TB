@@ -130,6 +130,7 @@ custom_components
 | SA | System Charge Limit | % | 70 to 100 | 1 | System maximum charge SOC |
 | SO | System Load Port Discharge Limit| % | 1 to 30 | 1 | System load port discharge SOC limit |
 | PT | System Auto-Shutdown Time Setting | min | 30 to 1440 | 1 | System auto-shutdown time |
+| MG | Maximum grid-connected output power | W | 1 to 2400 | 1 | Maximum grid-connected output power |
 
 ### Button
 
@@ -144,6 +145,8 @@ custom_components
 | LM | Local Mode | Local mode switch |
 | MM | Local Zero Feed-in Mode | Local zero feed-in mode switch |
 | PM | Parallel Mode | Parallel mode switch |
+| LFB | Load priority switch | Load priority switch |
+| LPS | Off-grid output switch | Off-grid output switch |
 
 ### Text
 
